@@ -1,0 +1,34 @@
+db:数据库包
+   converter：转换器包
+      DateConverter：日期转换器的类
+   dao:room接口包
+      CommentDao：评论dao接口
+      ProductDao：产品dao接口
+   entity:实例包名
+      CommentEntity：评论实例
+      ProductEntity：产品实例
+   AppDataBase:数据库类
+   DataGenerator:数据生成类
+
+model:
+   Comment:评论接口
+   Product:产品接口
+
+ui:
+   BingdingsAdapters:
+   CommentAdapter:评论适配器
+   CommentClickCallback:评论点击回调接口
+   MainActivity:主页面
+   ProductAdapter:产品适配器
+   ProductClickCallback:产品点击回调接口
+   ProductFragment:产品界面
+   ProductListFragment:产品列表界面
+
+viewModel:
+   ProductListViewModel:产品列表viewmodel
+   ProductViewModel:产品viewmodel
+AppExecutors:全局线程池
+   
+BasicApp:基础APP
+
+DataRepository:数据仓库

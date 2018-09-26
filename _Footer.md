@@ -1,4 +1,0 @@
-db:
-ui:
-model:
-viewModel:
