@@ -3,7 +3,11 @@ db:数据库包
       DateConverter：日期转换器的类
    dao:room接口包
       CommentDao：评论dao接口
+         @Query("SELECT * FROM comments where productId = :productId")
+         @Insert(onConflict = OnConflictStrategy.REPLACE)
       ProductDao：产品dao接口
+         @Query("SELECT * FROM products")
+         @Query("select * from products where id = :productId")
    entity:实例包名
       CommentEntity：评论实例
       ProductEntity：产品实例
